@@ -1,0 +1,161 @@
+/* style.css */
+
+/* Tùy chỉnh thanh cuộn cho đồng bộ phong cách Cyberpunk */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #0d061f;
+}
+::-webkit-scrollbar-thumb {
+    background: #5d2b99;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #00f2fe;
+}
+
+/* Định dạng nền tổng thể của ứng dụng web */
+.stApp {
+    background: radial-gradient(circle at 50% 50%, #251240 0%, #0d061f 100%);
+    color: #e0d5f5;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Tùy chỉnh thanh Sidebar điều hướng bên trái */
+[data-testid="stSidebar"] {
+    background-color: #160b2b !important;
+    border-right: 2px solid #5d2b99;
+}
+
+/* Khoảng cách cho khu vực nội dung chính bên phải */
+.main .block-container {
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+/* Hiệu ứng chữ phát sáng Neon cho tiêu đề chính */
+.main-title {
+    text-align: center;
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 2.4rem;
+    margin-bottom: 5px;
+    text-shadow: 0 0 10px #bf46ff, 0 0 20px #bf46ff, 0 0 30px #bf46ff;
+    letter-spacing: 1px;
+}
+
+/* Tiêu đề phụ (Thông tin nhóm học tập) */
+.sub-title {
+    text-align: center;
+    color: #a394cc;
+    font-size: 1.05rem;
+    margin-bottom: 35px;
+    font-style: italic;
+}
+
+/* Thiết kế các thẻ KPI hiển thị số liệu dạng hộp Neon rực rỡ */
+.kpi-card {
+    background: rgba(22, 11, 43, 0.75);
+    border: 1px solid #00f2fe;
+    border-radius: 14px;
+    padding: 22px 15px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0, 242, 254, 0.15);
+    transition: all 0.3s ease-in-out;
+}
+
+/* Hiệu ứng khi di chuột qua các thẻ KPI (Nổi bật lên) */
+.kpi-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px rgba(0, 242, 254, 0.45);
+    border-color: #00f2fe;
+}
+
+/* Giá trị con số lớn bên trong KPI */
+.kpi-value {
+    font-size: 2.4rem;
+    font-weight: 800;
+    color: #00f2fe;
+    text-shadow: 0 0 10px rgba(0, 242, 254, 0.6);
+    margin-bottom: 5px;
+    line-height: 1.2;
+}
+
+/* Nhãn chú thích bên dưới con số KPI */
+.kpi-label {
+    font-size: 0.85rem;
+    color: #a394cc;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+/* Tùy chỉnh bo góc và màu sắc thanh Tabs điều hướng ở giữa màn hình */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 12px;
+    background-color: rgba(22, 11, 43, 0.9);
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #5d2b99;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Thiết kế cho từng Tab riêng biệt khi ở trạng thái bình thường */
+.stTabs [data-baseweb="tab"] {
+    height: 48px;
+    white-space: pre-wrap;
+    background-color: rgba(13, 6, 31, 0.5);
+    border-radius: 8px;
+    color: #a394cc !important;
+    font-weight: 600;
+    border: 1px solid transparent;
+    padding: 0 20px;
+    transition: all 0.2s ease;
+}
+
+.stTabs [data-baseweb="tab"]:hover {
+    color: #00f2fe !important;
+    background-color: rgba(93, 43, 153, 0.2);
+}
+
+/* Định dạng cho Tab khi đang được chọn (Active) */
+.stTabs [aria-selected="true"] {
+    background-color: #5d2b99 !important;
+    color: #00f2fe !important;
+    border: 1px solid #00f2fe !important;
+    box-shadow: 0 0 15px rgba(0, 242, 254, 0.35);
+}
+
+/* Đường viền và màu sắc của tiêu đề các phân mục nhỏ màu xanh */
+.section-header {
+    color: #00f2fe;
+    text-shadow: 0 0 8px rgba(0, 242, 254, 0.4);
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+    border-left: 4px solid #00f2fe;
+    padding-left: 10px;
+}
+
+/* Đường viền và màu sắc của tiêu đề các phân mục nhỏ màu tím */
+.section-header-purple {
+    color: #bf46ff;
+    text-shadow: 0 0 8px rgba(191, 70, 255, 0.4);
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+    border-left: 4px solid #bf46ff;
+    padding-left: 10px;
+}
+
+/* Hộp viền đứt nét hiển thị thông tin luận điểm, ghi chú báo cáo */
+.info-box {
+    background: rgba(22, 11, 43, 0.5);
+    border-radius: 10px;
+    padding: 20px;
+    border: 1px dashed #5d2b99;
+    color: #c4b8e2;
+    line-height: 1.6;
+}
